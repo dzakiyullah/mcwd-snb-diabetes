@@ -4,7 +4,7 @@ title: "MCWD-SNB: noise-budgeted channel dropout for multi-label networks (code 
 version: 1.0.0
 date-released: 2026-11-27
 license: MIT
-repository-code: "【GitHub URL】"
+repository-code: "https://github.com/dzakiyullah/mcwd-snb-diabetes"
 authors:
   - family-names: Dzakiyullah
     given-names: Nur Rachman
@@ -23,7 +23,7 @@ authors:
   - family-names: Jaber
     given-names: Mustafa Musa
     orcid: "https://orcid.org/0000-0002-5777-9428"
-    affiliation: "Iraqi Commission for Computers & Informatics"
+    affiliation: "University of Information Technology and Communications"
   - family-names: Purbohadi
     given-names: Dwi Joko
     affiliation: "Universitas Muhammadiyah Yogyakarta"
@@ -35,3 +35,4 @@ preferred-citation:
       given-names: Nur Rachman
   journal: "Applied Soft Computing (submitted)"
   year: 2026
+doi: 10.5281/zenodo.24585509
