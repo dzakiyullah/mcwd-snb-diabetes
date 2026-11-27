@@ -1,0 +1,37 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the article and this software."
+title: "MCWD-SNB: noise-budgeted channel dropout for multi-label networks (code and results)"
+version: 1.0.0
+date-released: 2026-11-27
+license: MIT
+repository-code: "【GitHub URL】"
+authors:
+  - family-names: Dzakiyullah
+    given-names: Nur Rachman
+    orcid: "https://orcid.org/0000-0001-8124-1655"
+    affiliation: "Universitas Alma Ata"
+  - family-names: Burhanuddin
+    given-names: M. A.
+    affiliation: "Universiti Teknikal Malaysia Melaka"
+  - family-names: Raja Ikram
+    given-names: Raja Rina
+    orcid: "https://orcid.org/0000-0002-9845-5155"
+    affiliation: "Universiti Teknikal Malaysia Melaka"
+  - family-names: Pethuraj
+    given-names: Mohamed Shakeel
+    affiliation: "Universitas Alma Ata"
+  - family-names: Jaber
+    given-names: Mustafa Musa
+    orcid: "https://orcid.org/0000-0002-5777-9428"
+    affiliation: "Iraqi Commission for Computers & Informatics"
+  - family-names: Purbohadi
+    given-names: Dwi Joko
+    affiliation: "Universitas Muhammadiyah Yogyakarta"
+preferred-citation:
+  type: article
+  title: "Noise-Budgeted Channel Dropout for Multi-Label Networks: Theory and a Large-Scale Evaluation on Diabetes Complications and Comorbidities"
+  authors:
+    - family-names: Dzakiyullah
+      given-names: Nur Rachman
+  journal: "Applied Soft Computing (submitted)"
+  year: 2026

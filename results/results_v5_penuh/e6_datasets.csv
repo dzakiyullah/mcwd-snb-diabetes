@@ -1,0 +1,7 @@
+dataset,n_train,n_test,features,labels,cardinality,density
+emotions,391,202,72,6,1.868,0.3114
+scene,1211,1196,294,6,1.074,0.179
+yeast,1500,917,103,14,4.237,0.3026
+birds,322,323,260,19,1.014,0.0534
+enron,1123,579,1001,52,3.378,0.065
+medical,333,645,1449,32,1.226,0.0383
